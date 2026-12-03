@@ -16,11 +16,11 @@
     ],
     "count": 10,
     "lines": {
-      "bought": "……",
-      "hated_on_menu": "……",
-      "not_on_menu": "……",
-      "sold_out": "……",
-      "too_expensive": "……"
+      "bought": "招牌鍋貼果然酥脆，讚！",
+      "hated_on_menu": "這菜單不合我胃口。",
+      "not_on_menu": "沒有招牌鍋貼？那算了。",
+      "sold_out": "招牌賣完了？下次早點來。",
+      "too_expensive": "這價錢有點超出預算。"
     }
   },
   {
@@ -41,11 +41,11 @@
     ],
     "count": 10,
     "lines": {
-      "bought": "……",
-      "hated_on_menu": "……",
-      "not_on_menu": "……",
-      "sold_out": "……",
-      "too_expensive": "……"
+      "bought": "韭菜鍋貼好香，下次再來。",
+      "hated_on_menu": "今天的菜我不太敢吃。",
+      "not_on_menu": "沒有韭菜鍋貼喔？可惜。",
+      "sold_out": "韭菜的賣完了，真不巧。",
+      "too_expensive": "八十塊吃不起這價錢啦。"
     }
   },
   {
@@ -65,11 +65,11 @@
     ],
     "count": 10,
     "lines": {
-      "bought": "……",
-      "hated_on_menu": "……",
-      "not_on_menu": "……",
-      "sold_out": "……",
-      "too_expensive": "……"
+      "bought": "早上來杯豆漿，真舒服。",
+      "hated_on_menu": "這菜單我沒辦法。",
+      "not_on_menu": "沒有豆漿？那我走了。",
+      "sold_out": "豆漿賣完了？好可惜。",
+      "too_expensive": "豆漿這麼貴，喝不起。"
     }
   }
 ]
